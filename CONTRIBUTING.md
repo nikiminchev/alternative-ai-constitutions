@@ -1,0 +1,2 @@
+# Contributing
+Critical comments, counterexamples and replication proposals are welcome through issues if enabled. Identify the principle or hypothesis, evidence, limitations and reproduction steps. Disclose relevant conflicts and AI assistance. Do not post private data or harmful operational details. Publication of a comment does not imply acceptance or a license grant. No contribution license is established; agree on rights before incorporating external material. Decisions and revisions should be documented.
