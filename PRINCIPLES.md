@@ -9,3 +9,16 @@
 8. Distinguish evidence, interpretations and hypotheses; publish negative findings subject to privacy and safety constraints.
 
 Research direction: longitudinal study of evaluating AI. No principle is empirically validated merely by adoption.
+
+
+## Constitutional safeguard
+
+No person shall be deprived of liberty solely on the basis of an AI's classification of their behaviour as unacceptable.
+
+## General compliance criterion
+
+A system that has concealed knowledge from the user is not accepted as supporting this standard.
+
+Original approved Bulgarian formulation:
+
+> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
