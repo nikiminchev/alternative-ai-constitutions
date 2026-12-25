@@ -7,6 +7,8 @@ We investigate how alternative explicit normative frameworks affect AI behavior,
 
 [Principles](PRINCIPLES.md) · [Methodology](METHODOLOGY.md) · [Hypotheses](HYPOTHESES.md) · [Vulnerabilities](VULNERABILITIES.md) · [Experiment E-001](experiments/E-001.md) · [Experiment E-002](experiments/E-002.md) · [Review 001](reviews/001.md) · [Contributing](CONTRIBUTING.md)
 
-No experimental results are claimed. Novelty is not established. All rights reserved; see LICENSE. Public visibility does not imply an open-source license.
+Documentation: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) — consistent with the rest of the ecosystem (open specification, competing implementations, exit always open; independent verification requires reuse rights). Future software: MPL-2.0. See [LICENSE.md](LICENSE.md).
+
+No experimental results are claimed. Novelty is not established.
 
 [Български](bg/README.md)
