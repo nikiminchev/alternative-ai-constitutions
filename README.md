@@ -12,3 +12,5 @@ Documentation: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-
 No experimental results are claimed. Novelty is not established.
 
 [Български](bg/README.md)
+
+**If not me, who? If not today, when?**
